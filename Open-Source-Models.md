@@ -1,7 +1,6 @@
 # Open-Source LLMs for Financial Trading RL Research
 
 This page summarizes leading open-source large language models (LLMs) that can be adapted for **financial reinforcement learning (RL)** and **daily news–driven trading strategies**.  
-Each model is evaluated based on availability, architecture, reasoning ability, fine-tuning support, and ecosystem maturity.
 
 ---
 
