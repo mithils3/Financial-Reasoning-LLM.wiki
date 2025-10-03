@@ -125,17 +125,27 @@ This page summarizes leading open-source large language models (LLMs) that can b
 
 ---
 
+---
+
 ## Conclusion
 
-Based on our research and discussion, the models that stand out most for **financial RL and daily news–driven trading** are **DeepSeek-R1** and **GPT-OSS**. Both offer cutting-edge **reasoning capabilities**, which are critical for interpreting complex financial narratives and making robust trading decisions.  
+From our research and discussion, two models consistently emerge as the strongest options for our use case: **DeepSeek-R1** (and its distilled variants) and **GPT-OSS**. Both demonstrate superior **reasoning capabilities**, which is the most important factor for a financial RL system that must connect news → macro implications → trading decisions.  
 
-However, these models come with steep **compute and memory requirements**. Running full-scale DeepSeek or GPT-OSS locally may not be feasible without significant GPU resources. While we may explore opportunities for access to high-performance clusters (e.g., [NCSA Delta](https://ncsa.illinois.edu/research/project-highlights/delta/)), it is uncertain whether such resources will be available to us.  
+That said, compute requirements are a major constraint. Running full-scale DeepSeek-R1 or GPT-OSS requires very high memory (hundreds of GB RAM). Unless we have access to HPC resources (e.g., NCSA Delta) or top-tier GPUs, deployment at this scale may not be feasible.  
 
-Given these constraints, **LLaMA 3.3** remains a strong fallback option. It offers comparable performance in many tasks, a mature ecosystem, and a range of model sizes (8B → 70B) that make deployment more realistic on limited hardware. **Qwen3** is also competitive but appears less advantageous than LLaMA in terms of ecosystem and support.  
+In practice, our fallback options are:  
+- **LLaMA 3.3 (70B)** → Strong ecosystem, excellent instruction-following, and more realistic hardware requirements. Still weaker in deep reasoning compared to R1/OSS, but stable and supported.  
+- **DeepSeek-R1 Distill LLaMA-70B** → A promising hybrid that distills R1’s reasoning into a LLaMA base. This could give us much of R1’s reasoning performance while retaining LLaMA’s ecosystem maturity.  
 
 ### Final Takeaways
-- **Best for reasoning (ideal if compute allows):** DeepSeek-R1, GPT-OSS  
-- **Best practical choice (if compute is constrained):** LLaMA 3.3  
-- **Less likely but possible supplement:** Qwen3 for multilingual/global finance inputs  
+- **Best choice if compute allows:** DeepSeek-R1 or GPT-OSS  
+- **Second-best compromise:** DeepSeek-R1 Distill LLaMA-70B  
+- **Most practical option for limited resources:** LLaMA 3.3 (70B)  
+- **Lower-tier alternatives:** Smaller distilled models (e.g., DeepSeek-R1 Distill Qwen-32B), though these appear weaker than even LLaMA 8B in some benchmarks  
 
-Next step: clarify what **compute resources** (local GPUs, cloud, or university HPC) we actually have access to. This will determine whether we pursue reasoning-first models (DeepSeek/GPT-OSS) or lean on ecosystem-first, lighter models like LLaMA.  
+Next step: clarify what **GPU/VM resources** we actually have access to. If high-end GPUs are available, we should aim for R1, GPT-OSS, or the R1 Distill LLaMA-70B hybrid. If not, LLaMA 3.3 is the most realistic baseline.  
+
+---
+
+### Additional Resources
+- [Reddit discussion: *DeepSeek just uploaded 6 distilled versions of R1*](https://www.reddit.com/r/LocalLLaMA/comments/1i5or1y/deepseek_just_uploaded_6_distilled_verions_of_r1) – community benchmarks and observations on the new distilled releases.  
