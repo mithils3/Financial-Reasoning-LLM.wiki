@@ -9,7 +9,9 @@ Huggingface dataset link of news dataset that we can use as a base to scrape new
 Kaggle version: https://www.kaggle.com/datasets/miguelaenlle/massive-stock-news-analysis-db-for-nlpbacktests
 
 
+
 Yahoo Finance API -> https://ranaroussi.github.io/yfinance/
+
 
 Alpha Vantage API -> https://www.alphavantage.co/documentation/
 
