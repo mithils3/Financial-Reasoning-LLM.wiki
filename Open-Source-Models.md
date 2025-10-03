@@ -122,3 +122,20 @@ This page summarizes leading open-source large language models (LLMs) that can b
 | **GPT-OSS**  | OpenAI-backed, reproducible, strong reasoning | Very new, heavy compute            | Benchmarking state-of-art reasoning in finance RL |
 | **Qwen3**    | Multilingual, scalable model sizes, competitive | Licensing + ecosystem gaps         | Global financial news parsing + multi-market analysis |
 | **LLaMA 3.3** | Ecosystem maturity, strong tooling, stable    | Slightly weaker reasoning, compute-heavy | RL integration, fine-tuning for finance, rapid deployment |
+
+---
+
+## Conclusion
+
+Based on our research and discussion, the models that stand out most for **financial RL and daily news–driven trading** are **DeepSeek-R1** and **GPT-OSS**. Both offer cutting-edge **reasoning capabilities**, which are critical for interpreting complex financial narratives and making robust trading decisions.  
+
+However, these models come with steep **compute and memory requirements**. Running full-scale DeepSeek or GPT-OSS locally may not be feasible without significant GPU resources. While we may explore opportunities for access to high-performance clusters (e.g., [NCSA Delta](https://ncsa.illinois.edu/research/project-highlights/delta/)), it is uncertain whether such resources will be available to us.  
+
+Given these constraints, **LLaMA 3.3** remains a strong fallback option. It offers comparable performance in many tasks, a mature ecosystem, and a range of model sizes (8B → 70B) that make deployment more realistic on limited hardware. **Qwen3** is also competitive but appears less advantageous than LLaMA in terms of ecosystem and support.  
+
+### Final Takeaways
+- **Best for reasoning (ideal if compute allows):** DeepSeek-R1, GPT-OSS  
+- **Best practical choice (if compute is constrained):** LLaMA 3.3  
+- **Less likely but possible supplement:** Qwen3 for multilingual/global finance inputs  
+
+Next step: clarify what **compute resources** (local GPUs, cloud, or university HPC) we actually have access to. This will determine whether we pursue reasoning-first models (DeepSeek/GPT-OSS) or lean on ecosystem-first, lighter models like LLaMA.  
