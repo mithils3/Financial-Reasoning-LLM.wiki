@@ -133,16 +133,14 @@ From our research and discussion, two models consistently emerge as the stronges
 
 That said, compute requirements are a major constraint. Running full-scale DeepSeek-R1 or GPT-OSS requires very high memory (hundreds of GB RAM). Unless we have access to HPC resources (e.g., NCSA Delta) or top-tier GPUs, deployment at this scale may not be feasible.  
 
-In practice, our fallback options are:  
-- **LLaMA 3.3 (70B)** → Strong ecosystem, excellent instruction-following, and more realistic hardware requirements. Still weaker in deep reasoning compared to R1/OSS, but stable and supported.  
-- **DeepSeek-R1 Distill LLaMA-70B** → A promising hybrid that distills R1’s reasoning into a LLaMA base. This could give us much of R1’s reasoning performance while retaining LLaMA’s ecosystem maturity.  
+In practice, our fallback options are: 
+- **DeepSeek-R1 Distill LLaMA-70B** → A strong compromise that distills R1’s reasoning ability into a LLaMA base, giving much of the reasoning benefit while maintaining manageable requirements.  
+- **DeepSeek-R1 Distill LLaMA-8B** → A lighter alternative that is far easier to run locally, though with significantly reduced reasoning power compared to the 70B model.  
 
 ### Final Takeaways
 - **Best choice if compute allows:** DeepSeek-R1 or GPT-OSS  
-- **Second-best compromise:** DeepSeek-R1 Distill LLaMA-70B  
-- **Most practical option for limited resources:** LLaMA 3.3 (70B)  
-- **Lower-tier alternatives:** Smaller distilled models (e.g., DeepSeek-R1 Distill Qwen-32B), though these appear weaker than even LLaMA 8B in some benchmarks  
-
+- **Second-best compromise:** DeepSeek-R1 Distill LLaMA-70B 
+- **Lower-tier alternatives:** Smaller distilled models (e.g., DeepSeek-R1 Distill LLaMA-8B)
 Next step: clarify what **GPU/VM resources** we actually have access to. If high-end GPUs are available, we should aim for R1, GPT-OSS, or the R1 Distill LLaMA-70B hybrid. If not, LLaMA 3.3 is the most realistic baseline.  
 
 ---
