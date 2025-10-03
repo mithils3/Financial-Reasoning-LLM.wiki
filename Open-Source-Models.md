@@ -142,7 +142,7 @@ In practice, our fallback options are:
 - **Second-best compromise:** DeepSeek-R1 Distill LLaMA-70B 
 - **Lower-tier alternatives:** Smaller distilled models (e.g., DeepSeek-R1 Distill LLaMA-8B)
 
-Next step: clarify what **GPU/VM resources** we actually have access to. If high-end GPUs are available, we should aim for R1, GPT-OSS, or the R1 Distill LLaMA-70B hybrid. If not, LLaMA 3.3 is the most realistic baseline.  
+Next step: clarify what **GPU/VM resources** we actually have access to. If high-end GPUs are available, we should aim for R1, GPT-OSS. If not the R1 Distill LLaMA-70B is the most realistic option.  
 
 ---
 
