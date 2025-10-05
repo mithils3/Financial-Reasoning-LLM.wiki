@@ -1,4 +1,3 @@
-Currently working
 Training language models to follow instructions with human feedback -> https://arxiv.org/abs/2203.02155
 
 # BloombergGPT:
@@ -79,7 +78,6 @@ Example 3: Income statement summary
 
 > Advantage: Though it is weaker than Bloomberg, it uses fewer GPU hours for training
 
----------------------------------------------------IN Progress ------------------------------------------------------------
 # InvestLM
 ## Websites:
 * Official website: https://investlm.hkust.edu.hk/
