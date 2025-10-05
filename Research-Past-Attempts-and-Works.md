@@ -73,23 +73,42 @@ Training language models to follow instructions with human feedback -> https://a
 
 > Output: neutral
 Example 3: Income statement summary 
-> Input: Instruction: Provide a summary and analysis of the company's income statement, including year-on-year trends for revenues, operating income, and net income. Input: [Raw financial data from the income statement]
+> Input: Instruction: Provide a summary and analysis of the company's income statement, including year-on-year trends for revenues, operating > income, and net income. Input: [Raw financial data from the income statement]
 
 > Output: Revenues were $10M (up 5% from $9.5M last year), with a gross profit of $4M (40% gross margin), operating income $1M (10% operating margin), and net income $0.8M (8% net margin). This indicates a healthy revenue growth, though profit margins remain relatively stable.
 
 > Advantage: Though it is weaker than Bloomberg, it uses fewer GPU hours for training
 
 ---------------------------------------------------IN Progress ------------------------------------------------------------
-# GPT-NeoX-20B
+# InvestLM
 ## Websites:
-* Paper: https://arxiv.org/pdf/2204.06745
-* 
-## Details:
-* Description: 
+* Official website: https://investlm.hkust.edu.hk/
+* Github: https://github.com/AbaciNLP/InvestLM
+* Paper: https://arxiv.org/abs/2309.13064
+## Details: 
+* Description: InvestLM is a Generative AI for Finance and Investment developed by HKUST(Hong Kong University of Science and Technology) 
 * Open-sourced GPT
-* Model: 
-* Data source: 
+* Model: open-source LLaMA foundation mode
+Similar to FInGPT, InvestLM gives a list of Data, 
+* Instructional Dataset: 
+> 1. Stackexchange QFin: a set of questions with answers from the quantitative finance board.
+> 2. CFA questions: Chartered Financial Analyst Questions with answers
+> 3. Academic Journals: Economic journals, such as Journal of Finance
+> 4. Textbooks 
+> 5. SEC filings
+> 6. Financial NLP tasks: manually respond to augment the label instead of directly use the corresponding label as the output
+> 7. Investment questions
+Break down: 
+<img width="451" height="328" alt="Screenshot 2025-10-05 at 5 07 17 PM" src="https://github.com/user-attachments/assets/100edea0-2967-4d26-81a1-ebafbf07291d" />
+
 * Results: 
+Evaluation:
+<img width="864" height="278" alt="Screenshot 2025-10-05 at 5 08 08 PM" src="https://github.com/user-attachments/assets/07e46b9c-9ce4-4d86-bd2a-70bd014178a3" />
+
+Benchmark comparison:
+<img width="873" height="348" alt="Screenshot 2025-10-05 at 5 08 59 PM" src="https://github.com/user-attachments/assets/6baafa65-e053-49f3-ad6f-747f0a0dcc04" />
+ 
+
 
 
 
