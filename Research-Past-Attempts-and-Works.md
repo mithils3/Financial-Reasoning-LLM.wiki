@@ -22,15 +22,25 @@ Training language models to follow instructions with human feedback -> https://a
 
 - Example in/outputs:
 > Input: Get me the last price and market cap for Apple
+
 > Output: get(px_last,cur_mkt_cap) for([’AAPL US Equity’])
+
 > Input: Tesla price
+
 > Output: get(px_last) for([’TSLA US Equity’])
+
 > Input: Get the yield and spread for EC527035 Corp and AL580550 Corp
+
 > Output: get(yield,spread) for([’EC527035 Corp’,’AL580550 Corp’])
+
 > Input: Apple and IBM market cap and eps
+
 > Output: get(cur_mkt_cap,is_eps) for([’AAPL US Equity’,’IBM US Equity’])
+
 > Input: industry subgroup of IBM, Apple, Microsoft, Google
+
 > Output: get(industry_subgroup()) for([’AAPL US Equity’,’IBM US Equity’,
+
 > ’MSFT US Equity’,’ GOOGL US Equity
 
 * Past Attempts: Though it outperformed many open-sourced models, advanced general-purpose models outperform BloombergGPT, such as ChatGPT 4.
