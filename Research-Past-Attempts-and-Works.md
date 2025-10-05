@@ -46,7 +46,51 @@ Training language models to follow instructions with human feedback -> https://a
 * Past Attempts: Though it outperformed many open-sourced models, advanced general-purpose models outperform BloombergGPT, such as ChatGPT 4.
 - It excels at joint tasks like Named Entity Recognition and Disambiguation 
 
+# FinGPT
+## Websites:
+* GitHub: https://github.com/AI4Finance-Foundation/FinGPT
+* Official website: https://huggingface.co/FinGPT
+* Paper: https://arxiv.org/abs/2306.06031
+
+## Details:
+* Description: Taking a data-centric approach, with potential application of roboadvising, algorithmic trading, and low-code development.
+* Open-sourced LLM
+* Model: LLaMA2
+* Framework:
+<img width="823" height="495" alt="Screenshot 2025-10-05 at 4 22 39 PM" src="https://github.com/user-attachments/assets/50ae06d5-648c-4769-9e03-fd1b6b01a08e" />
+
+* Data source: FinGPT does not provide a percentage of datasets; rather, it lists the data sources:
+> 1. Financial news
+> 2. Social Media
+> 3. Filings
+> 4. Trends
+> 5. Academic datasets
+
+
+* Results: 
+* example in/outputs:
+> Input: Instruction: What is the sentiment of this news? Please choose an answer from {negative/neutral/positive}. Input: L&T has also        > committed to redeeming the remaining shares by the end of 2011.
+
+> Output: neutral
+Example 3: Income statement summary 
+> Input: Instruction: Provide a summary and analysis of the company's income statement, including year-on-year trends for revenues, operating income, and net income. Input: [Raw financial data from the income statement]
+
+> Output: Revenues were $10M (up 5% from $9.5M last year), with a gross profit of $4M (40% gross margin), operating income $1M (10% operating margin), and net income $0.8M (8% net margin). This indicates a healthy revenue growth, though profit margins remain relatively stable.
+
+> Advantage: Though it is weaker than Bloomberg, it uses fewer GPU hours for training
+
 ---------------------------------------------------IN Progress ------------------------------------------------------------
+# GPT-NeoX-20B
+## Websites:
+* Paper: https://arxiv.org/pdf/2204.06745
+* 
+## Details:
+* Description: 
+* Open-sourced GPT
+* Model: 
+* Data source: 
+* Results: 
+
 
 
 
