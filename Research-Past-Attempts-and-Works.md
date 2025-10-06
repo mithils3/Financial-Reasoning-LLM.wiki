@@ -175,8 +175,7 @@ Latest earnings report: Company A beats expectations, raises guidance
 
 ## Results
 - **Performance:** Claimed improved efficiency and performance compared to previous DeepSeek versions  
-- **Evaluation:** Tested in **FinRL Contest 2025**
-
+- **Evaluation:** FinRL-DAPO-SR achieved 2nd place in Task 1 of the FinRL Contest 2025, demonstrating strong performance on the NASDAQ-100 by integrating DAPO with LLM-based sentiment and risk signals.
 ---
 
 ## Example Input/Output
