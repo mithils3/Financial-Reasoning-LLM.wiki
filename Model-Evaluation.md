@@ -17,9 +17,7 @@ All evaluation will use **out-of-sample (OOS)** data from the testing period.
 ## **2. Benchmarks & Comparisons**
 Evaluate the LLM strategy against:
 1. **Market Benchmark:** S&P 500 (SPY) buy-and-hold performance.  
-2. **Equal-Weighted Portfolio:** Simple average of universe returns.  
-3. **News-Sentiment Baseline:** Trade directionally on positive vs. negative tone using sentiment scores.  
-4. *(Optional)* **Non-LLM Model:** Linear regression or XGBoost trained on structured sentiment features for comparison.
+2. **Equal-Weighted Portfolio:** Simple average of universe returns.
 
 ---
 
@@ -53,6 +51,7 @@ Evaluate the LLM strategy against:
   - *p* ≥ 0.05 → possible noise  
 - Use results to determine if observed profitability is statistically meaningful.
 
+**[How to Evaluate the Effectiveness of a Trading Strategy: p-Values and Bootstrapping](https://www.linkedin.com/pulse/how-evaluate-effectiveness-trading-strategy-p-values-carlo-zarattini-coxme/)**
 ---
 
 ## **5. Qualitative Review**
