@@ -1,4 +1,4 @@
-# Data Training Pipeline
+# Phase 2: Data Training Pipeline
 This section details the end-to-end pipeline for acquiring, processing, and preparing the data to train our LLM to interpret news and execute market actions.
 
 ## Overview
