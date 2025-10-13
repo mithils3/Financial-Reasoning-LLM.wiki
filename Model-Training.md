@@ -30,3 +30,81 @@ class TradingHead(nn.Module):
         action_logits = self.action_classifier(hidden_states[:, -1, :])
         confidence = torch.sigmoid(self.confidence_regressor(hidden_states[:, -1, :]))
         return action_logits, confidence
+
+# Model Training
+
+## Training Stages
+
+### Stage 1: Financial Language Pre-training
+**Objective:** Adapt general language model to financial domain
+
+**Dataset:**
+- Financial news articles
+- SEC filings (10-K, 10-Q)
+- Earnings call transcripts
+- Analyst reports
+
+**Training Objective:** Causal language modeling
+
+**Hyperparameters:**
+- Learning Rate: 5e-5
+- Batch Size: 32
+- Epochs: 3
+- Sequence Length: 512
+
+---
+
+### Stage 2: Supervised Fine-Tuning (SFT)
+**Objective:** Teach model to generate trading actions from news
+
+**Dataset Format:**
+System: You are a trading algorithm. Analyze news and output trading actions.
+
+User:
+News: {news_text}
+Market Context: {market_data}
+
+Assistant:
+Action: {BUY|SELL|HOLD|REDUCE}
+Confidence: {0.85}
+Reasoning: {trading_rationale}
+
+text
+
+**Training Data:**
+- 50,000 labeled news-action pairs
+- Time-period: 2010-2023
+- Market coverage: SP500 constituents
+
+**Hyperparameters:**
+- Learning Rate: 1e-5
+- Batch Size: 16
+- Epochs: 5
+- Warmup Steps: 100
+
+---
+
+### Stage 3: Reinforcement Learning (PPO)
+**Objective:** Optimize for profitable trading behavior
+
+**Reward Function Components:**
+- Profit/Loss based on action correctness
+- Confidence calibration penalty
+- Risk-adjusted returns (Sharpe ratio)
+- Drawdown prevention
+
+**Action Space:**
+- BUY
+- SELL  
+- HOLD
+- REDUCE_POSITION
+
+**Training Setup:**
+- PPO with clipping range: 0.2
+- Value function coefficient: 0.5
+- Entropy coefficient: 0.01
+- Gamma: 0.99
+
+---
+
+## Training Pipelinee-models/) - Base models we're considering
