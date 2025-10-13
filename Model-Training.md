@@ -29,7 +29,8 @@ class TradingHead(nn.Module):
     def forward(self, hidden_states):
         action_logits = self.action_classifier(hidden_states[:, -1, :])
         confidence = torch.sigmoid(self.confidence_regressor(hidden_states[:, -1, :]))
-        return action_logits, confidence
+        return action_logits, confidence 
+```
 
 # Model Training
 
