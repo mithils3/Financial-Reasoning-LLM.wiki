@@ -107,4 +107,25 @@ text
 
 ---
 
-## Training Pipelinee-models/) - Base models we're considering
+## Training Configuration
+
+### Hyperparameters
+```yaml
+# Core Training Parameters
+base_learning_rate: 1e-5
+batch_size: 16
+gradient_accumulation_steps: 4
+max_grad_norm: 1.0
+weight_decay: 0.01
+warmup_ratio: 0.1
+
+# LoRA Configuration
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.1
+lora_target_modules: ["q_proj", "v_proj"]
+
+# Optimization
+optimizer: "adamw_torch"
+lr_scheduler: "cosine"
+max_steps: 10000
