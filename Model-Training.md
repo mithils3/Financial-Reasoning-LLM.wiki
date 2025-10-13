@@ -32,7 +32,6 @@ class TradingHead(nn.Module):
         return action_logits, confidence 
 ```
 
-# Model Training
 
 ## Training Stages
 
