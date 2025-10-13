@@ -137,7 +137,7 @@ max_steps: 10000
 - **VRAM:** ~40GB per GPU for 7B model
 - **RAM:** 128GB+ system memory
 - **Storage:** 1TB+ high-speed SSD for datasets
-
+We need High-speed GPUs (A100/H100) are essential for handling long sequences, large batch sizes, and mixed-precision training efficiently during fine-tuning and RLHF for our model.
 ### Key Monitoring Metrics
 ```python
 # Essential training metrics to track
