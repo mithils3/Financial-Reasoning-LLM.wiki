@@ -129,3 +129,22 @@ lora_target_modules: ["q_proj", "v_proj"]
 optimizer: "adamw_torch"
 lr_scheduler: "cosine"
 max_steps: 10000
+```
+## Training Infrastructure & Monitoring
+
+### Hardware Requirements
+- **GPUs:** 4-8x A100 40GB/80GB (or equivalent)
+- **VRAM:** ~40GB per GPU for 7B model
+- **RAM:** 128GB+ system memory
+- **Storage:** 1TB+ high-speed SSD for datasets
+
+### Key Monitoring Metrics
+```python
+# Essential training metrics to track
+training_metrics = {
+    "action_accuracy": "Classification accuracy",
+    "perplexity": "Language modeling quality", 
+    "sharpe_ratio": "Risk-adjusted returns",
+    "max_drawdown": "Worst peak-to-trough",
+    "confidence_calibration": "Brier score"
+}
